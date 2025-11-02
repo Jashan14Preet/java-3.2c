@@ -1,0 +1,2 @@
+USE testdb;
+CREATE TABLE Account (id VARCHAR(50) PRIMARY KEY, balance DOUBLE);
